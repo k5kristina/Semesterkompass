@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaufen - Semesterkompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+  <header>
+    <img src="bilder/logo.svg" alt=""> <span class="name">Semesterkompass</span>
+    <nav aria-label="Hauptmenü">
+      <a href="index.html">Startseite</a>
+      <a href="kaufen.html" aria-current="page">Kaufen</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="lizenz.html">Lizenz</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+  </header>
+  <main id="inhalt">
+
+    <h1>Kaufen</h1>
+    <p>Achtung: Das ist nur eine Demo, das Formular schickt nichts ab.</p>
+    <form action="#">
+      <p><label for="produkt">Produkt</label><br>
+        <select id="produkt" name="produkt">
+          <option>Semesterkompass Basic (0 €)</option>
+          <option>Semesterkompass Plus monatlich (4,90 €)</option>
+          <option>Semesterkompass Plus jährlich (39 €)</option>
+        </select>
+      </p>
+      <p><label for="name">Name (Pflichtfeld)</label><br>
+        <input id="name" name="name" autocomplete="name" required>
+      </p>
+      <p><label for="email">E-Mail-Adresse (Pflichtfeld)</label><br>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </p>
+      <fieldset>
+        <legend>Zahlungsart</legend>
+        <input type="radio" id="karte" name="zahlung" checked> <label for="karte">Kreditkarte</label><br>
+        <input type="radio" id="eps" name="zahlung"> <label for="eps">eps-Überweisung</label>
+      </fieldset>
+      <p><input type="checkbox" id="agb" required> <label for="agb">Ich akzeptiere die <a
+            href="lizenz.html">Lizenzbedingungen</a> (Pflichtfeld)</label></p>
+      <p><button type="submit">Kaufen</button></p>
+    </form>
+
+  </main>
+  <footer>
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <a href="barrierefreiheit.html">Barrierefreiheit</a>
+    <a href="medien.html">Bildnachweise &amp; Lizenzen der Medien</a>
+    <a href="kontakt.html">Kontakt</a>
+    <p>&copy; 2026 Semesterkompass GmbH (fiktives Unternehmen, Uni-Projekt)</p>
+  </footer>
+</body>
+
+</html>

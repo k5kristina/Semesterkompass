@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="t">
+  <title id="t">Semesterkompass Bildmarke: Kompass mit Nadel</title>
+  <circle cx="50" cy="50" r="40" fill="none" stroke="#9fdccb" stroke-width="9"/>
+  <path d="M50 22 C68 34 68 62 50 78 C32 62 32 34 50 22 Z" fill="#9fdccb"/>
+  <path d="M50 30 V72" stroke="#13232b" stroke-width="3" stroke-linecap="round"/>
+</svg>
